@@ -1,1 +1,1 @@
-$data modify block ~ 319 ~ Items[0].components."minecraft:fireworks".flight_duration set value $(flight)b
+$data modify entity @s equipment.mainhand.components."minecraft:fireworks".flight_duration set value $(flight)b

@@ -7,9 +7,9 @@
                     "type": "minecraft:item",
                     "name": "minecraft:firework_rocket",
                     "weight": 1,
-                    "functions": [
+                    "modifier": [
                         {
-                            "function": "minecraft:set_components",
+                            "type": "minecraft:set_components",
                             "components": {
                                 "minecraft:fireworks": {
                                     "flight_duration": 1,

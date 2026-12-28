@@ -1,2 +1,2 @@
-# Apply the random Color and Shape to the item in the Sky Barrel
-$data modify block ~ 319 ~ Items[{id:"minecraft:firework_star"}].components."minecraft:firework_explosion" merge value {shape:"$(shape)", colors:[$(color)], has_trail:true}
+# Apply the random Color, Shape, Trail, and Twinkle to the firework star in the trader's mainhand
+$data modify entity @s equipment.mainhand.components."minecraft:firework_explosion" set value {shape:"$(shape)", colors:[$(color)], has_trail:$(trail), has_twinkle:$(twinkle)}
